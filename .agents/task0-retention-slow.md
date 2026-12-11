@@ -259,3 +259,5 @@ Decision gates — agreed **before** seeing data (see CR-005 Task 3):
 | 2026-12-09 19:30 | 109.2d | wss://offchain.pub | 0/18 | 0% | 18/20 (90%) |  |
 | 2026-12-10 21:28 | 110.3d | wss://relay.damus.io | 0/10 | 0% | 10/20 (50%) |  |
 | 2026-12-10 21:28 | 110.3d | wss://offchain.pub | 0/18 | 0% | 18/20 (90%) |  |
+| 2026-12-11 22:30 | 111.4d | wss://relay.damus.io | 0/10 | 0% | 10/20 (50%) |  |
+| 2026-12-11 22:30 | 111.4d | wss://offchain.pub | 0/18 | 0% | 18/20 (90%) |  |

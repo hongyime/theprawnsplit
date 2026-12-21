@@ -1,0 +1,22 @@
+# Regenerate: op inject -i .env.tpl -o .env
+NX_DAEMON=op://Personal/env-theprawnsplit/NX_DAEMON
+TURBO_CACHE=op://Personal/env-theprawnsplit/TURBO_CACHE
+TURBO_DOWNLOAD_LOCAL_ENABLED=op://Personal/env-theprawnsplit/TURBO_DOWNLOAD_LOCAL_ENABLED
+TURBO_REMOTE_ONLY=op://Personal/env-theprawnsplit/TURBO_REMOTE_ONLY
+TURBO_RUN_SUMMARY=op://Personal/env-theprawnsplit/TURBO_RUN_SUMMARY
+VERCEL=op://Personal/env-theprawnsplit/VERCEL
+VERCEL_ENV=op://Personal/env-theprawnsplit/VERCEL_ENV
+VERCEL_GIT_COMMIT_AUTHOR_LOGIN=op://Personal/env-theprawnsplit/VERCEL_GIT_COMMIT_AUTHOR_LOGIN
+VERCEL_GIT_COMMIT_AUTHOR_NAME=op://Personal/env-theprawnsplit/VERCEL_GIT_COMMIT_AUTHOR_NAME
+VERCEL_GIT_COMMIT_MESSAGE=op://Personal/env-theprawnsplit/VERCEL_GIT_COMMIT_MESSAGE
+VERCEL_GIT_COMMIT_REF=op://Personal/env-theprawnsplit/VERCEL_GIT_COMMIT_REF
+VERCEL_GIT_COMMIT_SHA=op://Personal/env-theprawnsplit/VERCEL_GIT_COMMIT_SHA
+VERCEL_GIT_PREVIOUS_SHA=op://Personal/env-theprawnsplit/VERCEL_GIT_PREVIOUS_SHA
+VERCEL_GIT_PROVIDER=op://Personal/env-theprawnsplit/VERCEL_GIT_PROVIDER
+VERCEL_GIT_PULL_REQUEST_ID=op://Personal/env-theprawnsplit/VERCEL_GIT_PULL_REQUEST_ID
+VERCEL_GIT_REPO_ID=op://Personal/env-theprawnsplit/VERCEL_GIT_REPO_ID
+VERCEL_GIT_REPO_OWNER=op://Personal/env-theprawnsplit/VERCEL_GIT_REPO_OWNER
+VERCEL_GIT_REPO_SLUG=op://Personal/env-theprawnsplit/VERCEL_GIT_REPO_SLUG
+VERCEL_OIDC_TOKEN=op://Personal/env-theprawnsplit/VERCEL_OIDC_TOKEN
+VERCEL_TARGET_ENV=op://Personal/env-theprawnsplit/VERCEL_TARGET_ENV
+VERCEL_URL=op://Personal/env-theprawnsplit/VERCEL_URL

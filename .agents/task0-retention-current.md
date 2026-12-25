@@ -691,3 +691,11 @@ Decision gates — agreed **before** seeing data (see CR-005 Task 3):
 | 2026-12-24 14:00 | 123.5d | wss://nostr.mom | 0/20 | 0% | 20/20 (100%) |  |
 | 2026-12-24 14:00 | 123.5d | wss://offchain.pub | 0/19 | 0% | 19/20 (95%) |  |
 | 2026-12-24 14:00 | 123.5d | wss://relay.snort.social | 0/20 | 0% | 20/20 (100%) |  |
+
+| date (UTC) | elapsed | relay | retention | ret % | ingest | note |
+|---|---|---|---|---|---|---|
+| 2026-12-25 13:40 | 124.5d | wss://nos.lol | 0/20 | 0% | 20/20 (100%) |  |
+| 2026-12-25 13:40 | 124.5d | wss://relay.primal.net | 0/20 | 0% | 20/20 (100%) |  |
+| 2026-12-25 13:40 | 124.5d | wss://nostr.mom | 0/20 | 0% | 20/20 (100%) |  |
+| 2026-12-25 13:40 | 124.5d | wss://offchain.pub | 0/19 | 0% | 19/20 (95%) |  |
+| 2026-12-25 13:40 | 124.5d | wss://relay.snort.social | 0/20 | 0% | 20/20 (100%) |  |
